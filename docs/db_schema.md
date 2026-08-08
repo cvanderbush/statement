@@ -1,10 +1,10 @@
-## Securities
+# Securities
 
-| Field       | Type        | NULL | Special     |
-| ----------- | ----------- | ---- | ----------- |
-| SecId       | varchar(20) | no   | primary key |
-| Description | varchar(50) | no   |             |
-| AssetType   | varchar(10) | no   | check/enum  |
+| Field       | Type | NULL | Special     |
+| ----------- | ---- | ---- | ----------- |
+| SecId       | text | no   | primary key |
+| Description | text | no   |             |
+| AssetType   | text | no   | check/enum  |
 
 ## Positions
 
@@ -16,8 +16,9 @@
 
 ## Prices
 
-| Field   | Type        | NULL | Special               |
-| ------- | ----------- | ---- | --------------------- |
-| PriceId | int         | no   | primary key           |
-| SecId   | varchar(20) | no   | foreign key           |
-| Date    | Date        | no   | C.O.B. only - no time |
+| Field      | Type          | NULL | Special               |
+| ---------- | ------------- | ---- | --------------------- |
+| PriceId    | integer       | no   | primary key           |
+| SecId      | text          | no   | foreign key           |
+| price_date | Date          | no   | C.O.B. only - no time |
+| price      | numeric(12,6) | no   |                       |

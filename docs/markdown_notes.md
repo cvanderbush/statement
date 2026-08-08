@@ -1,8 +1,10 @@
+# Markdown Notes
+
 In VS Code  
 Ctrl-Shift-V => toggle between raw markdown and rendered Preview  
 Ctrl-K V => open Preview to the side
 
-# Project Notes
+## Project Notes
 
 ## TODO
 
@@ -31,8 +33,12 @@ Returns:
 
 ## Links
 
-- https://fastapi.tiangolo.com/
-- https://developer.mozilla.org/
+Not sure why, but proper handling of bare urls includes putting angle brackets around them.
+
+If you don't want the url to be active, enclose it in backticks
+
+- <https://developer.mozilla.org/>
+- `https://fastapi.tiangolo.com/`
 
 ## Tables
 
@@ -100,7 +106,7 @@ Prettier will autoformat on save
 -L indicates how many levels down to expand  
 -I means don't include
 
-```
+```bash
 carl@Carls-Envy:~$ tree projects/fastapi-js/ -L 3 -I "__pycache__|.git"
 
 projects/fastapi-js/
