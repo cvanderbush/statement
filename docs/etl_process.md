@@ -41,12 +41,20 @@ architecture-beta
 
 ## To Do
 
-⬜ trigger to update modified date fields
+✅ trigger to update modified date fields
 
-⬜ create pricing table in db
+✅ create pricing table in db
 
-⬜ stored procedure to update prices
+✅ stored procedure to update prices
 
-⬜ add sql folder in project
+✅ handle bond prices in percent, require new field in security? ❌ Or build logic in pandas that saves price as a percent ✅
+
+✅ tighten up price inserts so it doesn't insert if a price already exists, maybe same left join, insert where null
+
+✅ do analysis to see if other tables need this too
+
+✅ add sql folder in project
+
+⬜ create main.py
 
 ⬜ put sql files required to create the investments database, including tables, keys, stored procs, triggers, etc.
